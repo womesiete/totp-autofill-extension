@@ -23,7 +23,7 @@
 		"npm": ">=10.0.0"
 	},
 	"dependencies": {
-		"otplib": "13.4.1"
+		"otplib": "13.5.0"
 	},
 	"devDependencies": {
 		"copy-webpack-plugin": "14.0.0",
